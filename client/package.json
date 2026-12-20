@@ -1,0 +1,28 @@
+{
+  "name": "@cineseat/client",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.3.0",
+    "axios": "^1.8.3",
+    "lucide-react": "^0.468.0",
+    "react-hot-toast": "^2.5.2"
+  },
+  "devDependencies": {
+    "vite": "^6.2.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^3.4.17",
+    "postcss": "^8.5.3",
+    "autoprefixer": "^10.4.21",
+    "vitest": "^4.1.12",
+    "jsdom": "^26.0.0",
+    "@testing-library/react": "^16.2.0",
+    "@testing-library/jest-dom": "^6.6.3"
+  }
+}
